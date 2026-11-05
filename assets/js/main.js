@@ -195,7 +195,7 @@
   };
   const STORE_BADGE_DATA = {
     en: {
-      comingSoon: 'Coming Soon',
+      comingSoon: 'Coming soon',
       mac: {
         alt: 'Download on the Mac App Store',
         ariaPrefix: 'coming soon on the Mac App Store',
@@ -421,7 +421,7 @@
   // ── Cookie Consent Injector ──────────────────────────────
   // Usage: <body data-cookie-consent>
   const COOKIE_STRINGS = {
-    en: { text: 'We use cookies to analyze site traffic and improve your experience. By clicking "Accept", you consent to our use of cookies.', accept: 'Accept', deny: 'Deny', privacy: 'Privacy Policy' }
+    en: { text: 'We use cookies to analyse site traffic. By clicking "Accept", you consent to our use of cookies.', accept: 'Accept', deny: 'Deny', privacy: 'Privacy policy' }
   };
 
   function initCookieConsent() {
